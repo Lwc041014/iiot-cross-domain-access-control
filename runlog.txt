@@ -1,0 +1,13 @@
+Linux x86_64 3.12.16 cryptography 50.0.0
+['paper', 64, 39, 0, 0]
+['all_fields', 9, 0, 16, 0]
+['selective', 25, 0, 0, 0]
+cases 2187 completion visits 16384 (ref,paper) Counter({('DENY', 'UNKNOWN'): 1216, ('DENY', 'DENY'): 459, ('WAIT', 'UNKNOWN'): 448, ('WAIT', 'PERMIT'): 39, ('PERMIT', 'PERMIT'): 25})
+WAIT cases 487 column totals [6026, 1516, 1280, 1103, 4923]
+version checks 17 disagreements [('flags', 4), ('work', 2), ('identity', 2), ('both', 0)]
+flags n 200 median_us 631.3585 p95_us 874.769
+work n 200 median_us 624.661 p95_us 876.363
+identity n 200 median_us 619.3715 p95_us 790.242
+both n 200 median_us 624.13 p95_us 810.87
+ledger replay: 10 blocks 2ad15f2326fc18ea35dd0a14871c1f839245981e1351ca5d23841f9269653f3e
+integration cases 30 all passed
