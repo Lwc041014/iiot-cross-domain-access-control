@@ -1,0 +1,7 @@
+event,before,after,first,expected,flags,work,identity,both,both_bytes
+none,2,2,WAIT qualified,permit,permit,permit,permit,permit,56
+other,2,3,WAIT qualified,permit,permit,permit,permit,permit,56
+transfer_return,3,5,WAIT qualified,work_version,permit,work_version,permit,work_version,0
+off_on,5,7,WAIT qualified,identity_version,permit,permit,identity_version,identity_version,0
+both,7,11,WAIT qualified,work_version,permit,work_version,identity_version,work_version,0
+closed,11,12,WAIT qualified,inactive,inactive,inactive,inactive,inactive,0
