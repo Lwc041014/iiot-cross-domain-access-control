@@ -1,0 +1,31 @@
+case,expected,actual,bytes,sha256,height
+W1,committed,committed,0,,1
+W2,committed,committed,0,,2
+W3,committed,committed,0,,3
+valid,permit,permit,56,2cf747b8090f2af2536d5fd28c118ac776c47e352116df92d80b756b9c3fd5ea,3
+wrong key,identity,identity,0,,3
+first,permit,permit,56,2cf747b8090f2af2536d5fd28c118ac776c47e352116df92d80b756b9c3fd5ea,3
+repeat,challenge,challenge,0,,3
+missing AA signature,attribute_signature,attribute_signature,0,,3
+ticket binding,ticket,ticket,0,,3
+pending,WAIT qualified,WAIT qualified,0,,3
+irrelevant,permit,permit,56,2cf747b8090f2af2536d5fd28c118ac776c47e352116df92d80b756b9c3fd5ea,3
+supplement deny,DENY prohibited,DENY prohibited,0,,3
+supplement allow,permit,permit,56,2cf747b8090f2af2536d5fd28c118ac776c47e352116df92d80b756b9c3fd5ea,3
+other device,DENY outside,DENY outside,0,,3
+unknown type,DENY schema,DENY schema,0,,3
+no acceptance,signature_B,signature_B,0,,3
+not transferable,not transferable,not transferable,0,,3
+receiver unknown,receiver PDP,receiver PDP,0,,3
+receiver denied,receiver PDP,receiver PDP,0,,3
+move A-B,committed,committed,0,,4
+move B-A,committed,committed,0,,5
+freeze,committed,committed,0,,6
+resume,committed,committed,0,,7
+leave,committed,committed,0,,8
+back,committed,committed,0,,9
+terminate,committed,committed,0,,10
+no reopening,closed or owner,closed or owner,0,,10
+no reuse,bad open,bad open,0,,10
+injected unavailable,unavailable,unavailable,0,,10
+absent vote,endorsement_vendor,endorsement_vendor,0,,10

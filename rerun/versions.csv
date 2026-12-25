@@ -1,0 +1,18 @@
+event,height,w,user,wv,iv,expected,flags,work,identity,both
+moved old,4,W1,A,1,1,False,inactive,inactive,inactive,inactive
+new owner,4,W1,B,2,1,True,permit,permit,permit,permit
+return old,5,W1,A,1,1,False,permit,work_version,permit,work_version
+return new,5,W1,A,3,1,True,permit,permit,permit,permit
+paused,6,W1,A,3,1,False,inactive,inactive,inactive,inactive
+other work,6,W2,A,1,1,True,permit,permit,permit,permit
+resume old,7,W1,A,3,1,False,permit,work_version,permit,work_version
+resume new,7,W1,A,5,1,True,permit,permit,permit,permit
+leave W1,8,W1,A,5,1,False,inactive,inactive,inactive,inactive
+leave W2,8,W2,A,1,1,False,inactive,inactive,inactive,inactive
+independent,8,W3,C,1,1,True,permit,permit,permit,permit
+back W1 old,9,W1,A,5,1,False,permit,permit,identity_version,identity_version
+back W2 old,9,W2,A,1,1,False,permit,permit,identity_version,identity_version
+back W1 new,9,W1,A,5,3,True,permit,permit,permit,permit
+back W2 new,9,W2,A,1,3,True,permit,permit,permit,permit
+closed,10,W1,A,5,3,False,inactive,inactive,inactive,inactive
+surviving,10,W2,A,1,3,True,permit,permit,permit,permit
